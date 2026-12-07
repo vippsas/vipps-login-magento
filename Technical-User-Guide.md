@@ -1,6 +1,6 @@
 <!-- START_METADATA
 ---
-title: Vipps/MobilePay Login for Adobe Commerce user guide
+title: Login module for Adobe Commerce user guide
 sidebar_label: User guide
 sidebar_position: 30
 hide_table_of_contents: true

@@ -1,6 +1,6 @@
 <!-- START_METADATA
 ---
-title: Vipps/MobilePay Login for Adobe Commerce / Magento
+title: Login module for Adobe Commerce / Magento
 sidebar_label: Introduction
 sidebar_position: 1
 description: Allow customers to log in to Adobe Commerce websites using the Vipps or MobilePay app.
@@ -15,7 +15,7 @@ END_METADATA -->
 
 ![Support and development by bluemint](./docs/images/bluemint.svg)
 
-*This plugin is built and maintained by [bluemint](https://www.bluemint.no/) and is hosted on [GitHub](https://github.com/vippsas/vipps-magento).
+*This plugin is built and maintained by [bluemint](https://www.bluemint.no/) and is hosted on [GitHub](https://github.com/vippsas/vipps-login-magento).
 For support, email us at [vipps@bluemint.dev](mailto:vipps@bluemint.dev)*
 
 <!-- START_COMMENT -->

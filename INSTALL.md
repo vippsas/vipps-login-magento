@@ -1,6 +1,6 @@
 <!-- START_METADATA
 ---
-title: Vipps/MobilePay Login for Adobe Commerce / Magento Plugin installation guide
+title: Login module for Adobe Commerce installation guide
 sidebar_label: Installation guide
 sidebar_position: 20
 description: Install the Vipps/MobilePay Login for Adobe Commerce.
