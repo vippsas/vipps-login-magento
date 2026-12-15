@@ -102,7 +102,7 @@ use Vipps MobilePay Login functionality.
 
     To start using Login, you must first have a Vipps MobilePay merchant account with login
     functionality. If you don't already have this, you can
-    [*Login*](https://vippsmobilepay.com/online/login).
+    [*Login*](https://vippsmobilepay.com/en-NO/business/login).
 
 2. Retrieve your [API keys](https://developer.vippsmobilepay.com/docs/knowledge-base/api-keys/) to send with your API requests.
 
