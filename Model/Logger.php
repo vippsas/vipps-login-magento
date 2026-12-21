@@ -17,7 +17,6 @@
 namespace Vipps\Login\Model;
 
 use DateTimeZone;
-use Magento\Payment\Gateway\ConfigInterface;
 use Monolog\Handler\HandlerInterface;
 
 class Logger extends \Monolog\Logger
@@ -36,7 +35,7 @@ class Logger extends \Monolog\Logger
         array $processors = [],
         ?DateTimeZone $timezone = null
     ) {
-        if (!$config->getValue('debug')) {
+        if (!$config->isDebug()) {
             unset($handlers['debug']);
         }
 
