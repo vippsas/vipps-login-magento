@@ -13,6 +13,18 @@ All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog and this project adheres to Semantic Versioning.
 
+## [2.6.4] - 2026-12-21
+
+### Fixed
+- The login button works again when vipps/module-payment is not installed. Since 2.6.2 it failed with
+  `ReflectionException: Class "Vipps\Payment\GatewayEpayment\Config\Config" does not exist` (GitHub issue #78).
+- The login debug log follows the login module's own Debug setting (Stores, Configuration, Vipps, Login) again.
+  Since 2.6.2 it followed the Vipps payment module's Debug setting instead.
+
+### Changed
+- `Vipps\Login\Model\Logger` takes `Vipps\Login\Model\ConfigInterface` as its `config` argument instead of
+  `Magento\Payment\Gateway\ConfigInterface`. If you set that argument in your own `di.xml`, remove it.
+
 ## [2.6.3] - 2026-06-10
 
 ### Fixed

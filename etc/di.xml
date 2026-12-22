@@ -44,7 +44,6 @@
     <type name="Vipps\Login\Model\Logger">
         <arguments>
             <argument name="name" xsi:type="string">vipps</argument>
-            <argument name="config" xsi:type="object">Vipps\Payment\GatewayEpayment\Config\Config</argument>
             <argument name="handlers"  xsi:type="array">
                 <item name="error" xsi:type="object">Vipps\Login\Model\Logger\Handler\Error</item>
                 <item name="debug" xsi:type="object">Vipps\Login\Model\Logger\Handler\Debug</item>
